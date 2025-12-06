@@ -1,0 +1,9 @@
+{
+  "name": "Pichoq Assistant",
+  "description": "An AI-powered shopping assistant helping users find tools and knives in Uzbekistan using visual analysis, search, and maps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
